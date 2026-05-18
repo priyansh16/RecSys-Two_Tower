@@ -79,7 +79,10 @@ Sessions are constructed from chronological user histories using sliding windows
 ## Serving (AWS Lambda)
 
 * Model and FAISS index loaded once per container (cold-start optimization)
-* Precomputed item embeddings enable efficient retrieval
+* Precomputed item embeddings enable efficient retrieval.
+
+* Note: Due to AWS Lambda size constraints for PyTorch dependencies, this project demonstrates the deployment architecture conceptually. 
+In production, this would be deployed using container-based services (e.g., ECS, SageMaker, or Lambda container images).
 
 ### Request
 
