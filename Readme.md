@@ -67,14 +67,6 @@ Sessions are constructed from chronological user histories using sliding windows
 | Recall@50 (full corpus) | 0.458 | — | — |
 | Sampled Recall@10 | 0.742 | — | — |
 
-| Metric                             | Value    |
-| ---------------------------------- | -------- |
-| Recall@10 (full catalog)           | **0.20** |
-| Recall@50                          | **0.46** |
-| Sampled Recall@10 (100 candidates) | **0.74** |
-| Random baseline Recall@10          | 0.004    |
-| Popularity baseline Recall@10      | 0.02     |
-
 **Interpretation:**
 
 * ~10× improvement over popularity baseline
